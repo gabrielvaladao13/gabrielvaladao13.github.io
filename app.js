@@ -70,7 +70,7 @@ function detail(){
  const [kind,id]=location.hash.slice(1).split('/');
  const item=(kind==='project'?projects:kind==='blog'?posts:[]).find(i=>i.id===id);
  const cv=kind==='cv';
- if(!item&&!cv){if(dialog.open)dialog.close();document.title='Gabriel Meira | Data Science & Football Analytics';return}
+ if(!item&&!cv){if(dialog.open)dialog.close();document.title='Gabriel Valadão Meira | Data Science & Football Analytics';return}
  const heading=cv?'Gabriel Valadão Meira':item.title[en];
  let kicker=cv?t('Currículo','Résumé'):kind==='blog'?'Blog · '+item.topic[en]+when(item):item.tags.join(' · ');
  let content='<span class="kicker">'+kicker+'</span><h2 id="title">'+heading+'</h2>';
@@ -91,7 +91,7 @@ function detail(){
  if(blog)content+='<a href="#blog/'+blog.id+'" class="link accent">'+t('Ler no blog','Read blog post')+'</a>';
  content+='</div>';
  }
- $('article').innerHTML=content;document.title=heading+' | Gabriel Meira';
+ $('article').innerHTML=content;document.title=heading+' | Gabriel Valadão Meira';
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;$('#close').focus({preventScroll:true});
  if(cv)$('#print').onclick=()=>window.print();

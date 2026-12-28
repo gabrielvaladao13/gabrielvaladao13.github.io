@@ -1,4 +1,4 @@
-# Gabriel Meira | Portfólio
+# Gabriel Valadão Meira | Portfólio
 
 Site pessoal com meus projetos, publicações e textos sobre ciência de dados, IA e futebol, em português e inglês.
 
